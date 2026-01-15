@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - PageTurner Books</title>
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">Page<span>Turner</span></div>
+            <nav>
+                <div class="menu-toggle" id="mobile-menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="store.html">Books</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html" class="user-icon">👤</a></li>
+                    <li><a href="cart.html" class="cart-icon">🛒 <span class="cart-count">0</span></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="cart">
+        <div class="container">
+            <h1>Your Cart</h1>
+            <div class="cart-container">
+           
+                <div class="cart-items">
+                  
+                    <div class="cart-item">
+                        <img src="book9.jpg" alt="Book Cover">
+                        <div class="cart-item-info">
+                            <h3>MALAUNGE AWRUDUDA</h3>
+                            <p>Non-Fiction</p>
+                            <p class="price">LKR 765.00</p>
+                        </div>
+                        <div class="cart-item-actions">
+                            <input type="number" value="1" min="1">
+                            <button class="btn">Remove</button>
+                        </div>
+                    </div>
+
+                 
+                    <div class="cart-item">
+                        <img src="book10.jpg" alt="Book Cover">
+                        <div class="cart-item-info">
+                            <h3>MALAGIYA ATHTHO</h3>
+                            <p>Non-Fiction</p>
+                            <p class="price">LKR 765.00</p>
+                        </div>
+                        <div class="cart-item-actions">
+                            <input type="number" value="1" min="1">
+                            <button class="btn">Remove</button>
+                        </div>
+                    </div>
+                </div>
+
+                
+                <div class="cart-summary">
+                    <h2>Order Summary</h2>
+                    <p>Subtotal: <span class="total">LKR 1530.00</span></p>
+                    <p>Delivery: <span class="total">LKR 220.00</span></p>
+                    <p>Total: <span class="total">LKR 1750.00</span></p>
+                    <a href="" class="btn">Proceed to Checkout</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>BookBlitz</h3>
+                    <p>Your ultimate destination for books of all genres. We've been serving book lovers since 2010.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="store.html">Books</a></li>
+                        <li><a href="reviews.html">Reviews</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#">Fiction</a></li>
+                        <li><a href="#">Non-fiction</a></li>
+                        <li><a href="#">Science Fiction</a></li>
+                        <li><a href="#">Mystery</a></li>
+                        <li><a href="#">Self-Help</a></li>
+                    </ul>
+                </div>
+            <div class="copyright">
+                <p>&copy; 2025 BookBlitz. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+       
+        document.getElementById('mobile-menu').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('show');
+        });
+    </script>
+</body>
+</html>
+
+<style>
+
+    :root {
+        --primary-color: #1a4d2e;
+        --secondary-color: #ff9f29;
+        --text-color: #333333;
+        --light-bg: #f5f5f5;
+        --white: #ffffff;
+        --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: var(--text-color);
+        line-height: 1.6;
+    }
+
+    a {
+        text-decoration: none;
+        color: inherit;
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .btn {
+        display: inline-block;
+        background-color: var(--secondary-color);
+        color: var(--white);
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+        transition: all 0.3s ease;
+    }
+
+    .btn:hover {
+        background-color: #e88c13;
+        transform: translateY(-2px);
+    }
+
+
+    header {
+        background-color: var(--white);
+        box-shadow: var(--shadow);
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 0;
+    }
+
+    .logo {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: var(--primary-color);
+    }
+
+    .logo span {
+        color: var(--secondary-color);
+    }
+
+    nav ul {
+        display: flex;
+    }
+
+    nav li {
+        margin-left: 20px;
+    }
+
+    nav a {
+        font-weight: 500;
+        position: relative;
+        padding-bottom: 5px;
+    }
+
+    nav a:after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: 0;
+        left: 0;
+        background-color: var(--secondary-color);
+        transition: width 0.3s ease;
+    }
+
+    nav a:hover:after {
+        width: 100%;
+    }
+
+    .cart-icon {
+        position: relative;
+    }
+
+    .cart-count {
+        position: absolute;
+        top: -10px;
+        right: -10px;
+        background-color: var(--secondary-color);
+        color: var(--white);
+        border-radius: 50%;
+        width: 20px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 0.8rem;
+    }
+
+    .menu-toggle {
+        display: none;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 21px;
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        height: 3px;
+        width: 100%;
+        background-color: var(--primary-color);
+        border-radius: 10px;
+    }
+
+
+    .cart {
+        padding: 60px 0;
+    }
+
+    .cart h1 {
+        font-size: 2.5rem;
+        color: var(--primary-color);
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .cart-container {
+        display: flex;
+        gap: 40px;
+    }
+
+    .cart-items {
+        flex: 2;
+    }
+
+    .cart-item {
+        display: flex;
+        align-items: center;
+        background-color: var(--white);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+        padding: 20px;
+        margin-bottom: 20px;
+        transition: transform 0.3s ease;
+    }
+
+    .cart-item:hover {
+        transform: translateY(-5px);
+    }
+
+    .cart-item img {
+        width: 100px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-right: 20px;
+    }
+
+    .cart-item-info {
+        flex: 1;
+    }
+
+    .cart-item-info h3 {
+        font-size: 1.2rem;
+        color: var(--primary-color);
+        margin-bottom: 10px;
+    }
+
+    .cart-item-info p {
+        font-size: 0.9rem;
+        color: #777;
+        margin-bottom: 10px;
+    }
+
+    .cart-item-info .price {
+        font-size: 1.1rem;
+        color: var(--secondary-color);
+        font-weight: bold;
+    }
+
+    .cart-item-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .cart-item-actions input {
+        width: 50px;
+        padding: 5px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        text-align: center;
+    }
+
+    .cart-item-actions .btn {
+        padding: 5px 10px;
+        font-size: 0.9rem;
+    }
+
+    .cart-summary {
+        flex: 1;
+        background-color: var(--white);
+        border-radius: 8px;
+        box-shadow: var(--shadow);
+        padding: 20px;
+    }
+
+    .cart-summary h2 {
+        font-size: 1.5rem;
+        color: var(--primary-color);
+        margin-bottom: 20px;
+    }
+
+    .cart-summary p {
+        font-size: 1rem;
+        margin-bottom: 15px;
+    }
+
+    .cart-summary .total {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: var(--secondary-color);
+    }
+
+    .cart-summary .btn {
+        width: 100%;
+        text-align: center;
+        margin-top: 20px;
+    }
+
+    footer {
+        background-color: #333;
+        color: var(--white);
+        padding: 60px 0 30px;
+    }
+    
+    .footer-container {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 30px;
+    }
+    
+    .footer-column {
+        flex: 1;
+        padding: 0 15px;
+    }
+    
+    .footer-column h3 {
+        font-size: 1.2rem;
+        margin-bottom: 20px;
+        color: var(--secondary-color);
+    }
+    
+    .footer-column ul li {
+        margin-bottom: 10px;
+    }
+    
+    .footer-column a:hover {
+        color: var(--secondary-color);
+    }
+    
+    .social-links {
+        display: flex;
+        gap: 15px;
+    }
+    
+    .social-link {
+        display: inline-block;
+        width: 40px;
+        height: 40px;
+        background-color: #444;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+    }
+    
+    .social-link:hover {
+        background-color: var(--secondary-color);
+        transform: translateY(-5px);
+    }
+    
+    .copyright {
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid #444;
+    }
+
+
+    @media (max-width: 768px) {
+        .cart-container {
+            flex-direction: column;
+        }
+
+        .cart-item {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .cart-item img {
+            margin-right: 0;
+            margin-bottom: 15px;
+        }
+
+        .cart-item-actions {
+            justify-content: center;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .cart h1 {
+            font-size: 2rem;
+        }
+
+        .cart-item img {
+            width: 80px;
+            height: 120px;
+        }
+
+        .cart-item-info h3 {
+            font-size: 1rem;
+        }
+
+        .cart-item-info p {
+            font-size: 0.8rem;
+        }
+
+        .cart-summary h2 {
+            font-size: 1.2rem;
+        }
+
+        .cart-summary p {
+            font-size: 0.9rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .menu-toggle {
+            display: flex;
+        }
+        
+        nav ul {
+            display: none;
+            flex-direction: column;
+            position: absolute;
+            top: 70px;
+            left: 0;
+            width: 100%;
+            background-color: var(--white);
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+            padding: 20px 0;
+        }
+        
+        nav ul.show {
+            display: flex;
+        }
+        
+        nav li {
+            margin: 0;
+            padding: 10px 20px;
+        }
+        
+        nav a:after {
+            display: none;
+        }
+        
+        .footer-container {
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .hero h1 {
+            font-size: 2.2rem;
+        }
+        
+        form {
+            flex-direction: column;
+        }
+        
+        input[type="email"] {
+            border-radius: 5px;
+            margin-bottom: 10px;
+        }
+        
+        form .btn {
+            border-radius: 5px;
+            width: 100%;
+        }
+    }
+
+</style>
